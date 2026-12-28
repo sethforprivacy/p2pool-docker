@@ -1,6 +1,6 @@
 # renovate: datasource=github-releases depName=SChernykh/p2pool
-ARG P2POOL_BRANCH=v4.18.1
-ARG P2POOL_COMMIT_HASH=abc833598f80d7a0345b6020ced90f19957d7a7c
+ARG P2POOL_BRANCH=v4.19
+ARG P2POOL_COMMIT_HASH=feae4f6fbb845f1ca7461ea0c1ee5c139dec48ec
 
 # Pin to the latest Ubuntu LTS for the build image base (digest-pinned, kept current by Renovate)
 FROM ubuntu:26.04@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd AS build
